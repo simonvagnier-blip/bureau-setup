@@ -1,0 +1,133 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Le bureau, avant / après</title>
+<style>
+:root{--ink:#111827;--mut:#6b7280;--bg:#f4f5f7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"SF Pro Text","Segoe UI",Inter,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:#0f172a;color:#fff;padding:56px 0 40px}
+header h1{font-size:clamp(32px,6vw,54px);font-weight:800;letter-spacing:-1px;line-height:1.05}
+header p{font-size:clamp(17px,2.4vw,21px);color:#cbd5e1;margin-top:14px;max-width:720px}
+.kpi{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.kpi div{background:#1e293b;border-radius:14px;padding:12px 18px;font-size:14px;color:#94a3b8}
+.kpi b{display:block;color:#fff;font-size:22px}
+section{padding:52px 0 8px}
+h2{font-size:clamp(26px,4vw,36px);font-weight:800;letter-spacing:-.5px}
+.lead{color:var(--mut);font-size:17px;margin:6px 0 22px}
+.ba{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.2);aspect-ratio:4/3;user-select:none;touch-action:pan-y;background:#000}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .top{clip-path:inset(0 0 0 50%)}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;transform:translateX(-2px)}
+.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 2px 12px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.ba .l{position:absolute;top:14px;padding:6px 14px;border-radius:99px;background:rgba(15,23,42,.8);color:#fff;font-weight:700;font-size:14px}
+.tabs{display:flex;gap:8px;margin:14px 0 0}
+.tabs button,.f{border:0;background:#e5e7eb;border-radius:99px;padding:8px 16px;font:600 14px inherit;cursor:pointer;color:var(--ink)}
+.tabs button.on,.f.on{background:var(--ink);color:#fff}
+.f i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
+.why div{background:#fff;border-radius:16px;padding:22px}
+.why .ic{font-size:30px} .why h3{font-size:19px;margin:8px 0 6px} .why p{color:#374151;font-size:15.5px}
+.fl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:16px}
+.card{display:flex;gap:14px;background:#fff;border-radius:16px;padding:14px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.th{position:relative;flex:0 0 112px;height:112px;background:#fff;border:1px solid #f0f0f2;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.th img{max-width:100px;max-height:100px}
+.nb{position:absolute;top:-8px;left:-8px;width:32px;height:32px;border-radius:50%;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;border:3px solid #fff;font-size:15px}
+.bd{min-width:0;flex:1} .tp{display:flex;justify-content:space-between;align-items:center}
+.bg{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;padding:2px 9px;border-radius:99px}
+.bg.e{background:#dcfce7;color:#166534} .bg.c{background:#f3f4f6;color:#4b5563}
+.pr{font-weight:800;font-size:19px} .bd h3{font-size:16px;line-height:1.25;margin:5px 0 3px}
+.ro{font-size:14.5px} .dt{font-size:13px;color:var(--mut);margin-top:3px} .mt{font-size:12.5px;color:#2563eb;margin-top:5px;font-weight:600}
+.tot{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.tot div{border-radius:16px;padding:18px 20px;background:#fff} .tot .e{border:2px solid #16a34a;background:#f0fdf4}
+.tot b{display:block;font-size:30px;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin-top:20px}
+.steps div{background:#fff;border-radius:16px;padding:20px 22px;font-size:15.5px}
+.steps h3{font-size:18px;margin-bottom:8px} .steps li{margin:6px 0 6px 20px}
+.dia{background:#fff;border-radius:16px;padding:10px;overflow-x:auto} .dia img{width:100%;min-width:640px;display:block}
+footer{padding:40px 0 60px;color:var(--mut);font-size:13px}
+@media(max-width:560px){.tot{grid-template-columns:1fr} .th{flex-basis:88px;height:88px} .th img{max-width:78px;max-height:78px}}
+</style></head><body>
+<header><div class="w">
+<h1>Le bureau, version rangée</h1>
+<p>3 Mac et 1 PC sur 2 écrans, une seule station de charge, plus aucun câble par terre. Et surtout : plus de Mac ouvert à plat qui fait plonger la tête.</p>
+<div class="kpi"><div><b>13</b>achats</div><div><b>331,17 €</b>pack essentiel</div><div><b>552,91 €</b>tout le setup</div><div><b>1</b>câble pour changer de Mac</div></div>
+</div></header>
+
+<section class="w" id="avant-apres">
+<h2>Avant / après</h2><p class="lead">Fais glisser le curseur.</p>
+<div class="ba" id="ba"><img src="img/avant.jpg" alt="Avant"><img class="top" id="after" src="img/apres.jpg" alt="Après">
+<span class="l" style="left:14px">Avant</span><span class="l" style="right:14px">Après</span>
+<div class="bar" id="bar"></div><div class="knob" id="knob">⇆</div></div>
+<div class="tabs"><button class="on" data-src="img/apres.jpg">Après, rangé</button><button data-src="img/apres-fidele.jpg">Après, achats seuls</button></div>
+<p class="note">Le « après » est une simulation par IA faite à partir de la vraie photo : les proportions sont approximatives.</p>
+</section>
+
+<section class="w" id="pourquoi"><h2>Le pourquoi</h2><p class="lead">Quatre problèmes, quatre réponses.</p>
+<div class="why"><div><div class="ic">🧍</div><h3>Ta posture d'abord</h3><p>Aujourd'hui le Mac est ouvert à plat : l'écran est bas, la tête plonge. Une fois rangés, les 3 Mac travaillent capot fermé et tu ne regardes plus que les 2 écrans, à hauteur des yeux.</p></div><div><div class="ic">🔌</div><h3>Un câble, pas cinq</h3><p>Le dock DisplayLink donne 2 écrans étendus sur chaque Mac, même le Neo et le M1, qui n'en gèrent qu'un seul en natif. Changer de Mac, c'est déplacer un câble.</p></div><div><div class="ic">⚡</div><h3>Une station de charge, pas quatre</h3><p>Le chargeur Anker de 200 W remplace 3 ou 4 blocs. La multiprise au sol saturée est remplacée par une 8 prises parafoudre, accrochée sous le plateau.</p></div><div><div class="ic">🧹</div><h3>Un sol vide</h3><p>Les câbles, la multiprise et la tour montent sous le plateau et suivent le bureau quand il monte. Il n'y a plus rien par terre pour le tapis de marche ni pour l'aspirateur.</p></div></div></section>
+
+<section class="w" id="produits"><h2>Les achats</h2><p class="lead">Prix Amazon.fr relevés le 4 décembre 2026. Chaque carte ouvre le produit.</p>
+<div class="fl"><button class="f on" data-f="all">Tout</button><button class="f" data-f="Essentiel">Essentiel</button><button class="f" data-f="ecran"><i style="background:#2563eb"></i>Écrans & Mac</button><button class="f" data-f="charge"><i style="background:#16a34a"></i>Charge</button><button class="f" data-f="elec"><i style="background:#ea580c"></i>Électricité & câbles</button><button class="f" data-f="range"><i style="background:#7c3aed"></i>Rangement</button></div>
+<div class="grid" id="grid"><a class="card" href="https://www.amazon.fr/dp/B0BLNCNCMZ" target="_blank" rel="noopener" data-z="ecran" data-n="Essentiel">
+<div class="th"><img loading="lazy" src="img/B0BLNCNCMZ.jpg" alt=""><span class="nb" style="background:#2563eb">1</span></div>
+<div class="bd"><div class="tp"><span class="bg e">Essentiel</span><span class="pr">134,99 €</span></div>
+<h3>UGREEN Revodok Pro 209 (DisplayLink)</h3><p class="ro">Un câble USB-C : 2 écrans étendus + clavier/souris + charge 85 W.</p><p class="dt">Marche sur le M5, le Neo et le M1 (pilote DisplayLink à installer une fois par Mac). Branche HDMI 1 + HDMI 2.</p><p class="mt">★ 4,2 · 984 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B0F3XCX1X2" target="_blank" rel="noopener" data-z="ecran" data-n="Essentiel">
+<div class="th"><img loading="lazy" src="img/B0F3XCX1X2.jpg" alt=""><span class="nb" style="background:#2563eb">2</span></div>
+<div class="bd"><div class="tp"><span class="bg e">Essentiel</span><span class="pr">26,99 €</span></div>
+<h3>OMOTON support vertical 3 emplacements</h3><p class="ro">Les 3 Mac rangés debout, capot fermé. Celui du dock travaille fermé.</p><p class="dt">Alu, fentes réglables de 0 à 3,5 cm : les 3 MacBook rentrent.</p><p class="mt">★ 4,8 · 67 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B0CZ7BN1MF" target="_blank" rel="noopener" data-z="charge" data-n="Essentiel">
+<div class="th"><img loading="lazy" src="img/B0CZ7BN1MF.jpg" alt=""><span class="nb" style="background:#16a34a">3</span></div>
+<div class="bd"><div class="tp"><span class="bg e">Essentiel</span><span class="pr">79,99 €</span></div>
+<h3>Anker Prime 200 W, 6 ports (GaN)</h3><p class="ro">Un seul bloc remplace 3 à 4 chargeurs : dock + 2 Mac en attente + iPhone.</p><p class="dt">2 ports à 100 W. Avec le lot de 2 câbles Anker 333 100 W (0,9 m) à 10,99 €.</p><p class="mt">★ 4,6 · 1 793 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B0FKHGHJMR" target="_blank" rel="noopener" data-z="charge" data-n="Confort">
+<div class="th"><img loading="lazy" src="img/B0FKHGHJMR.jpg" alt=""><span class="nb" style="background:#16a34a">4</span></div>
+<div class="bd"><div class="tp"><span class="bg c">Confort</span><span class="pr">86,87 €</span></div>
+<h3>Belkin UltraCharge 3-en-1 Qi2 25 W</h3><p class="ro">iPhone posé debout + Apple Watch + AirPods au même endroit.</p><p class="dt">Téléphone posé à hauteur des yeux, pas dans la main. Vu à 49,99 € fin sept. Moins cher : EXW Qi2.2 à 39,99 €.</p><p class="mt">★ 4,5 · 758 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B01N6GD9JO" target="_blank" rel="noopener" data-z="ecran" data-n="Essentiel">
+<div class="th"><img loading="lazy" src="img/B01N6GD9JO.jpg" alt=""><span class="nb" style="background:#2563eb">5</span></div>
+<div class="bd"><div class="tp"><span class="bg e">Essentiel</span><span class="pr">20,39 €</span></div>
+<h3>UGREEN switch USB 2 ordinateurs</h3><p class="ro">Un bouton : le clavier et la souris passent du Mac au PC.</p><p class="dt">Entrée 1 = dock, entrée 2 = PC fixe. Utile si clavier et souris ont un dongle USB.</p><p class="mt">★ 4,5 · 1 705 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B00NLYV7VS" target="_blank" rel="noopener" data-z="elec" data-n="Essentiel">
+<div class="th"><img loading="lazy" src="img/B00NLYV7VS.jpg" alt=""><span class="nb" style="background:#ea580c">6</span></div>
+<div class="bd"><div class="tp"><span class="bg e">Essentiel</span><span class="pr">27,99 €</span></div>
+<h3>Belkin multiprise parafoudre 8 prises</h3><p class="ro">Remplace la multiprise au sol. Elle est posée dans le plateau et monte avec le bureau.</p><p class="dt">Parafoudre 900 J, câble de 2 m. Un seul câble descend jusqu'au mur.</p><p class="mt">★ 4,7 · 3 728 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B0DZMQDLWW" target="_blank" rel="noopener" data-z="elec" data-n="Essentiel">
+<div class="th"><img loading="lazy" src="img/B0DZMQDLWW.jpg" alt=""><span class="nb" style="background:#ea580c">7</span></div>
+<div class="bd"><div class="tp"><span class="bg e">Essentiel</span><span class="pr">21,84 €</span></div>
+<h3>SURFOU plateau passe-câbles, sans perçage</h3><p class="ro">Sous le plateau, à l'arrière : la multiprise, le chargeur et les surplus de câble.</p><p class="dt">Pinces serrées à la main, rien à percer. Les câbles suivent le bureau quand il monte.</p><p class="mt">★ 4,4 · 628 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B0DGQHGRFL" target="_blank" rel="noopener" data-z="elec" data-n="Confort">
+<div class="th"><img loading="lazy" src="img/B0DGQHGRFL.jpg" alt=""><span class="nb" style="background:#ea580c">8</span></div>
+<div class="bd"><div class="tp"><span class="bg c">Confort</span><span class="pr">49,90 €</span></div>
+<h3>Colonne passe-câbles blanche (Ultimate Setup)</h3><p class="ro">Un seul faisceau propre du plateau au sol, qui suit le bureau en hauteur.</p><p class="dt">Aimantée au pied blanc, recoupable. Plus de nœud de câbles par terre.</p><p class="mt">★ 4,7 · 520 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B0DZ6F5B1V" target="_blank" rel="noopener" data-z="range" data-n="Confort">
+<div class="th"><img loading="lazy" src="img/B0DZ6F5B1V.jpg" alt=""><span class="nb" style="background:#7c3aed">9</span></div>
+<div class="bd"><div class="tp"><span class="bg c">Confort</span><span class="pr">45,99 €</span></div>
+<h3>PUTORSEN support PC sous bureau (35 kg)</h3><p class="ro">La tour monte sous le plateau : sol dégagé et câbles qui ne tirent plus.</p><p class="dt">Cadre en U prévu pour les bureaux assis-debout. Se visse sous le plateau.</p><p class="mt">★ 4,4 · 177 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B09Q55DWZM" target="_blank" rel="noopener" data-z="range" data-n="Confort">
+<div class="th"><img loading="lazy" src="img/B09Q55DWZM.jpg" alt=""><span class="nb" style="background:#7c3aed">10</span></div>
+<div class="bd"><div class="tp"><span class="bg c">Confort</span><span class="pr">13,99 €</span></div>
+<h3>KIWIFOTOS crochet casque sous bureau</h3><p class="ro">Le casque quitte la tablette des écrans.</p><p class="dt">Pince 10 à 40 mm, sans perçage, crochet pivotant.</p><p class="mt">★ 4,6 · 914 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B09PLKCGHY" target="_blank" rel="noopener" data-z="range" data-n="Confort">
+<div class="th"><img loading="lazy" src="img/B09PLKCGHY.jpg" alt=""><span class="nb" style="background:#7c3aed">11</span></div>
+<div class="bd"><div class="tp"><span class="bg c">Confort</span><span class="pr">24,99 €</span></div>
+<h3>FRETONBA tiroir sous bureau (grand)</h3><p class="ro">Paquet, briquet, mouchoirs, stylos : le plateau reste vide.</p><p class="dt">Adhésif, blanc comme le bureau. Laisser sécher 24 h avant de le charger.</p><p class="mt">★ 4,3 · 456 avis · Voir sur Amazon →</p></div></a><a class="card" href="https://www.amazon.fr/dp/B092T8N7T3" target="_blank" rel="noopener" data-z="elec" data-n="Essentiel">
+<div class="th"><img loading="lazy" src="img/B092T8N7T3.jpg" alt=""><span class="nb" style="background:#ea580c">12</span></div>
+<div class="bd"><div class="tp"><span class="bg e">Essentiel</span><span class="pr">7,99 €</span></div>
+<h3>Attaches scratch réutilisables (lot de 50)</h3><p class="ro">Un scratch tous les 30 cm : chaque faisceau reste groupé.</p><p class="dt">Noir, 15 cm. Réutilisables.</p><p class="mt">★ 4,7 · 3 834 avis · Voir sur Amazon →</p></div></a>
+<a class="card" href="https://www.amazon.fr/dp/B09LCD851Z" target="_blank" rel="noopener" data-z="charge" data-n="Essentiel"><div class="th"><img loading="lazy" src="img/B09LCD851Z.jpg" alt=""><span class="nb" style="background:#16a34a">+</span></div>
+<div class="bd"><div class="tp"><span class="bg e">Essentiel</span><span class="pr">10,99 €</span></div><h3>Anker 333, 2 câbles USB-C 100 W (0,9 m)</h3><p class="ro">Pour relier le chargeur aux Mac rangés dans le support.</p><p class="mt">Voir sur Amazon →</p></div></a>
+</div>
+<div class="tot"><div class="e">Pack essentiel<b>331,17 €</b>dock, support, chargeur et câbles, switch, multiprise, plateau, scratchs</div><div>Tout le setup<b>552,91 €</b>en ajoutant la colonne, le support PC, la station iPhone, le crochet et le tiroir</div></div>
+</section>
+
+<section class="w" id="comment"><h2>Le comment</h2><p class="lead">Une seule prise murale pour tout le bureau.</p>
+<div class="dia"><img src="img/branchements.png" alt="Schéma de branchement"></div>
+<div class="steps">
+<div><h3>Passer d'un ordi à l'autre</h3><ol><li><b>D'un Mac à l'autre</b> : déplace le câble du dock d'un Mac à l'autre dans le support.</li><li><b>Du Mac au PC</b> : appuie sur le bouton du switch, puis sur la touche « source » des 2 écrans.</li><li>Le Mac branché au dock travaille <b>capot fermé</b>.</li></ol></div>
+<div><h3>Installation (environ 1 h)</h3><ol><li>Le plateau et le support PC sous le bureau</li><li>La multiprise et le chargeur dans le plateau, fixés avec les scratchs</li><li>Un seul câble jusqu'au mur, dans la colonne</li><li><b>DisplayLink Manager</b> sur chaque Mac</li></ol></div>
+<div><h3>À savoir</h3><ul><li>Clavier et souris en Bluetooth seul : le switch est inutile.</li><li>Netflix et les sites protégés ne s'affichent pas tant que DisplayLink tourne.</li><li>Le tapis de marche reste branché <b>directement au mur</b>.</li></ul></div>
+</div></section>
+<footer class="w">Préparé par Hermes · 4 décembre 2026 · prix et disponibilités susceptibles de changer.</footer>
+
+<script>
+const ba=document.getElementById('ba'),af=document.getElementById('after'),bar=document.getElementById('bar'),kn=document.getElementById('knob');
+function set(x){const r=ba.getBoundingClientRect();let p=Math.min(100,Math.max(0,(x-r.left)/r.width*100));af.style.clipPath=`inset(0 0 0 ${p}%)`;bar.style.left=kn.style.left=p+'%'}
+let d=false;ba.addEventListener('pointerdown',e=>{d=true;set(e.clientX)});addEventListener('pointermove',e=>{if(d)set(e.clientX)});addEventListener('pointerup',()=>d=false);
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');af.src=b.dataset.src});
+document.querySelectorAll('.f').forEach(b=>b.onclick=()=>{document.querySelectorAll('.f').forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;
+document.querySelectorAll('#grid .card').forEach(c=>c.style.display=(f==='all'||c.dataset.z===f||c.dataset.n===f)?'':'none')});
+</script></body></html>
